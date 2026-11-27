@@ -1,6 +1,6 @@
 {
   "name": "@esmirnov.ai/migraine-lab",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An interactive 2D migraine pathway, treatment comparison, and headless TypeScript simulator.",
   "type": "module",
   "license": "MIT",
